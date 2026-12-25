@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050609"/>
+      <stop offset="55%" stop-color="#0b1018"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#8cb3d9" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8cb3d9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+  <rect x="28" y="28" width="1144" height="364" rx="16" fill="none" stroke="rgba(242,240,235,0.14)" stroke-width="1.5"/>
+  
+      <rect x="770" y="110" width="240" height="200" rx="14" fill="rgba(255,255,255,0.03)" stroke="#8cb3d9" stroke-opacity="0.4" stroke-width="2"/>
+      <rect x="795" y="142" width="120" height="10" rx="5" fill="#8cb3d9" opacity="0.85"/>
+      <rect x="795" y="168" width="190" height="7" rx="3.5" fill="rgba(255,255,255,0.22)"/>
+      <rect x="795" y="188" width="165" height="7" rx="3.5" fill="rgba(255,255,255,0.16)"/>
+      <rect x="795" y="218" width="84" height="62" rx="8" fill="#e0b882" fill-opacity="0.18" stroke="#e0b882" stroke-opacity="0.45"/>
+      <rect x="895" y="218" width="88" height="62" rx="8" fill="#8cb3d9" fill-opacity="0.16" stroke="#8cb3d9" stroke-opacity="0.45"/>
+    
+  <text x="72" y="112" fill="#8cb3d9" font-family="monospace" font-size="18" letter-spacing="4">MAJOR 07 · DATA &amp; NL2SQL AI</text>
+  <text x="72" y="200" fill="#f2f0eb" font-family="sans-serif" font-weight="800" font-size="44">Conversational SQL Query Ge…</text>
+  <text x="72" y="252" fill="#b8c2cc" font-family="sans-serif" font-size="21">Natural-language-to-SQL compiler with safe read-only va…</text>
+  <rect x="72" y="294" width="142" height="3" fill="#8cb3d9"/>
+  <text x="72" y="346" fill="rgba(242,240,235,0.58)" font-family="monospace" font-size="15" letter-spacing="3">BHOWMAVERSE · GAGAN SAI SARVA BHOWMA</text>
+</svg>

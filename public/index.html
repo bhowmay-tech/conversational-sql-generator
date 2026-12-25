@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Conversational SQL Query Generator — BHOWMAVERSE</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">MAJOR 07 · Data & NL2SQL AI</div>
+        <h1>Conversational SQL Query Generator</h1>
+        <p class="subtitle">Translate plain-English questions into safe read-only SQL and inspect live results.</p>
+      </div>
+      <span class="badge">● LOCAL ENGINE READY</span>
+    </header>
+    
+        <section class="card" style="margin-bottom:18px"><h2>Ask in Plain English</h2><input id="q" value="Show top 3 major projects by stars" /><div class="row"><button id="btn">Generate & Execute SQL</button><button class="ghost" onclick="ask('How many live projects?')">Count Live</button><button class="ghost" onclick="ask('Show projects with stars > 40 by visits')">Stars &gt; 40</button></div><div id="err" class="err"></div></section>
+        <section class="card"><h2>Generated SQL</h2><pre id="sql"></pre><h2 style="margin-top:14px">Query Results</h2><div id="tbl"></div></section>
+      
+    <footer class="footer">
+      <span>BHOWMAVERSE · conversational-sql-generator</span>
+      <span>MIT © 2026 Gagan Sai Sarva Bhowma</span>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

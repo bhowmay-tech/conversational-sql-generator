@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { nlToSql, validateSafeSql } from '../src/engine.mjs';
+test('compiles top major query safely', () => { const r = nlToSql('Show top 2 major projects by stars'); assert.match(r.sql, /LIMIT 2/); assert.equal(r.rows.length, 2); });
+test('blocks destructive SQL', () => { assert.throws(() => validateSafeSql('DROP TABLE projects;'), /unsafe SQL/); });
